@@ -1,0 +1,45 @@
+PARA INICIAR EL CONTENEDOR DOCKER
+
+Revisar que el docker funcione, sino, copiamos y pegamos de nuestro proyecto
+docker compose up -d
+
+PARA INICIAR EL VUE
+
+    (SI HAY QUE INSTALARLO):
+        En la carpeta raíz
+            - npm init vue frontend
+            - y
+            - Vitest
+            - Oxlint
+            - Yes
+        
+        En la carpeta frontend
+            - cd frontend
+            - npm install vite
+
+            - Y ya podemos ejecutar el npm run dev
+            - Para acceder a la ruta, copiamos de la terminal la url, normalmente: http://localhost:5173
+
+GENERAL
+    EN LA CARPETA RAÍZ
+        npm init -y
+        npm install -g nodemon express cors axios dotenv
+        (Si en algún momento hay algún fallo, dentro de cada carpeta [frontend, backend] ejecutamos el mismo comando que arriba)
+            - cd frontend // npm install -g nodemon express cors axios dotenv
+            - cd backend // npm install -g nodemon express cors axios dotenv
+
+        Si vemos que durante el proyecto nos hemos olvidado de algún paquete, ponemos npm install (nombre del paquete)
+
+PARA EL DEBUG
+    Abrimos la extensión Debug, y damos a create launch.json.
+    Damos a Node.js.
+    Add configuration.
+    Node.js nodemon
+    Y cambiamos:
+        - "program": "${workspaceFolder}/app.js",
+        - por: "program": "${file}",
+    Para ejecutar, sobre el server.js presionamos fn + f5. (Con esto podremos comprobar los errores que salgan en el código al hacer la consulta en el thunder client)
+    Lo dejamos encendido mientras estemos haciendo consultas API en el frontend
+
+UNA VEZ EN EL NAVEGADOR
+    Si queremos ver si hay algún error, presionamos f12 y damos a la opción: consola.
